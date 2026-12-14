@@ -1,0 +1,92 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 62.5%;
+  font-family: "Roboto", sans-serif;
+}
+
+.hero {
+  background-image: url("./images/olp-img-header.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.container {
+  max-width: 80rem;
+  margin: auto auto;
+}
+
+.nav-section {
+  background-color: rgb(250, 235, 215, 0.6);
+}
+
+.hero-navigation {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 0;
+  margin-bottom: 6rem;
+}
+
+.nav-brand {
+  font-size: 3rem;
+}
+
+.navigation-main,
+.navigation-sub {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  list-style-type: none;
+}
+
+.navigation-main > li,
+.navigation-sub > li {
+  font-size: 2rem;
+  transition: color ease-in 0.2s;
+}
+
+.navigation-main > li:hover,
+.navigation-sub > li:hover {
+  color: rgb(43, 37, 31);
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.hero-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.hero-heading {
+  font-size: 8rem;
+  font-weight: 200;
+  text-align: end;
+}
+
+.hero-paragraph {
+  font-size: 2rem;
+  margin-bottom: 6rem;
+}
+
+.hero-button {
+  font-size: 2rem;
+  font-weight: 200;
+  color: antiquewhite;
+  text-decoration: none;
+  padding: 0.5em 1.5em;
+  background-color: rgb(43, 37, 31);
+  transition: background-color ease-in 0.2s;
+  margin-bottom: 6rem;
+}
+
+.hero-button:hover {
+  background-color: rgb(71, 62, 53);
+}
