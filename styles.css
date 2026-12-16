@@ -39,7 +39,8 @@ html {
 }
 
 .nav-brand {
-  font-size: 3rem;
+  font-size: 4rem;
+  font-weight: 200;
 }
 
 .navigation-main,
@@ -71,12 +72,13 @@ html {
 
 .hero-heading {
   font-size: 8rem;
-  font-weight: 200;
+  font-weight: 100;
   text-align: end;
 }
 
 .hero-paragraph {
   font-size: 2rem;
+  font-weight: 300;
   margin-bottom: 6rem;
 }
 
@@ -164,4 +166,68 @@ html {
 .aboutus-link {
   font-size: 1.6rem;
   font-weight: 200;
+}
+
+/* ============= Footer ============= */
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+  flex-wrap: wrap;
+  padding: 6rem 0;
+}
+
+.footer-name-box,
+.footer-newsletter-box {
+  flex-basis: 20rem;
+}
+
+.footer-title {
+  font-size: 4rem;
+  font-weight: 200;
+}
+
+.footer-subtitle {
+  font-size: 1.6rem;
+  font-weight: 200;
+  margin-bottom: 2rem;
+}
+
+.list-title {
+  font-size: 1.6rem;
+  font-weight: 400;
+  margin-bottom: 2rem;
+}
+
+.footer-list {
+  list-style-type: none;
+  font-size: 1.4rem;
+  font-weight: 200;
+}
+
+.footer-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-input {
+  margin-bottom: 1rem;
+  height: 3rem;
+}
+
+.footer-form-button {
+  font-size: 1.6rem;
+  font-weight: 200;
+  color: antiquewhite;
+  text-decoration: none;
+  border: none;
+  padding: 0.5em 1.5em;
+  background-color: rgb(43, 37, 31);
+  transition: background-color ease-in 0.2s;
+  cursor: pointer;
+}
+
+.footer-form-button:hover {
+  background-color: rgb(71, 62, 53);
 }
